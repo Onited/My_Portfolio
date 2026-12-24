@@ -1,7 +1,9 @@
 # Portfolio de Dorian BAUDRY
 
-Ce projet est mon portfolio personnel construit avec Vue.js. Il présente mes compétences, mes projets précédents, mon CV et différentes façons de me contacter.
- [Mon portfolio](https://onited.github.io/My_Portfolio/#/)
+> **Ancienne version, faite en 2023.** Mon portfolio actuel est sur [onited.fr](https://onited.fr).
+
+Ce projet est mon premier portfolio personnel, construit avec Vue.js. Il présente mes compétences, mes projets précédents, mon CV et différentes façons de me contacter.
+ [Voir l'ancienne version](https://onited.github.io/My_Portfolio/#/)
 ![Aperçu du Portfolio](https://i.postimg.cc/3RPNKmVK/Screenshot-2023-11-03-at-16-46-16.png)
 
 ## Sections du Portfolio
